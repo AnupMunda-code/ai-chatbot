@@ -1,0 +1,15 @@
+html,
+body {
+  padding: 0;
+  margin: 0;
+  height: 100%;
+}
+
+#__next,
+body > div:first-child {
+  height: 100%;
+}
+
+* {
+  box-sizing: border-box;
+}
